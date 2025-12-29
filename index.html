@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VeloMoto Garage — велосипеди • мотоцикли • сервіс</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <a class="skip" href="#main">Перейти до основного вмісту</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">VM</div>
+        <div class="brand-text">
+          <div class="brand-title">VeloMoto Garage</div>
+          <div class="brand-sub">велосипеди • мотоцикли • сервіс</div>
+        </div>
+      </div>
+
+      <button class="burger" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="siteNav" class="nav">
+        <a class="nav-link is-active" href="index.html">Головна</a>
+        <a class="nav-link" href="catalog.html">Каталог</a>
+        <a class="nav-link" href="#service">Сервіс</a>
+        <a class="nav-link" href="#delivery">Доставка</a>
+        <a class="nav-link" href="#contacts">Контакти</a>
+        <a class="nav-link" href="login.html">Вхід</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Змінити тему">
+          <span aria-hidden="true">🌙</span>
+        </button>
+
+        <button class="cart-btn" type="button" data-cart-open aria-label="Відкрити кошик">
+          <span aria-hidden="true">🛒</span>
+          <span class="cart-count" data-cart-count>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Сядь і поїхали: від міста до бездоріжжя 🚴‍♀️🏍️</h1>
+        <p class="lead">
+          Обирай велосипед для щоденних маршрутів або мотоцикл для справжніх пригод.
+          У нас — підбір, налаштування, сервіс та чесні рекомендації.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="catalog.html">Перейти в каталог</a>
+          <button class="btn soft" type="button" data-promo-add>Акція тижня 🎁</button>
+        </div>
+
+        <ul class="stats" aria-label="Переваги магазину">
+          <li class="stat">
+            <div class="stat-top">24/7</div>
+            <div class="stat-sub">онлайн-замовлення</div>
+          </li>
+          <li class="stat">
+            <div class="stat-top">3</div>
+            <div class="stat-sub">категорії техніки</div>
+          </li>
+          <li class="stat">
+            <div class="stat-top">12</div>
+            <div class="stat-sub">місяців гарантії</div>
+          </li>
+        </ul>
+
+        <div class="stickers" aria-hidden="true">
+          <span class="sticker">⚡ швидко</span>
+          <span class="sticker">🧰 сервіс</span>
+          <span class="sticker">💚 чесно</span>
+          <span class="sticker">🗺️ пригоди</span>
+        </div>
+      </div>
+
+      <aside class="hero-right">
+        <article class="card tip-card">
+          <h2 class="card-title">Швидка порада</h2>
+          <p class="muted">Натисни — і отримай короткий лайфхак для безпеки та комфорту.</p>
+
+          <div class="tip-box" role="status" aria-live="polite" data-tip-box>
+            Шолом має бути першим апгрейдом. Завжди.
+          </div>
+
+          <button class="btn primary small" type="button" data-tip-next>Нова порада</button>
+
+          <div class="chips" role="list" aria-label="Швидкі переходи">
+            <a class="chip" role="listitem" href="catalog.html?type=bike">Велосипеди</a>
+            <a class="chip" role="listitem" href="catalog.html?type=moto">Мотоцикли</a>
+            <a class="chip" role="listitem" href="catalog.html?type=gear">Аксесуари</a>
+          </div>
+        </article>
+      </aside>
+    </section>
+
+    <section class="grid2">
+      <article class="card" id="service">
+        <h2 class="card-title">Сервіс</h2>
+        <ul class="list">
+          <li>налаштування гальм/перемикачів</li>
+          <li>перебір втулок, каретки</li>
+          <li>діагностика і чистка</li>
+        </ul>
+        <p class="muted">Потрібно “на вчора”? Напиши в контакти — відповімо швидко.</p>
+      </article>
+
+      <article class="card" id="delivery">
+        <h2 class="card-title">Доставка</h2>
+        <div class="delivery">
+          <div class="delivery-item">
+            <h3 class="sub-title">Самовивіз</h3>
+            <p class="muted">Безкоштовно. Узгодження часу телефоном.</p>
+          </div>
+          <div class="delivery-item">
+            <h3 class="sub-title">Доставка по Україні</h3>
+            <p class="muted">Нова пошта / Укрпошта. Вартість залежить від габаритів.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="card contacts" id="contacts">
+      <h2 class="card-title">Контакти (Львів)</h2>
+      <div class="contacts-grid">
+        <div>
+          <p><strong>Адреса:</strong> м. Львів, вул. Коперника, 12</p>
+          <p><strong>Телефон:</strong> +380 (67) 123-45-67</p>
+          <p><strong>Email:</strong> velomoto.garage@example.com</p>
+          <p class="muted">Дані нейтральні для навчального сайту.</p>
+        </div>
+
+        <div class="map">
+          <h3 class="sub-title">Міні-мапа</h3>
+          <div class="map-box" aria-label="Схематична мапа">
+            <div class="pin" aria-hidden="true">📍</div>
+            <div class="map-note">Львів • центр</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="wrap footer-row">
+        <div>© <span data-year></span> VeloMoto Garage</div>
+        <div class="muted">HTML + CSS + JS (навчальний проєкт)</div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- CART MODAL -->
+  <div class="modal" hidden data-cart-modal aria-hidden="true">
+    <div class="modal-backdrop" data-cart-close></div>
+
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-label="Кошик">
+      <div class="modal-head">
+        <h2 class="modal-title">Кошик</h2>
+        <button class="icon-btn" type="button" data-cart-close aria-label="Закрити">✕</button>
+      </div>
+
+      <div class="modal-body" data-cart-scroll>
+        <div class="cart-top">
+          <div class="muted">Сума:</div>
+          <div class="total" data-cart-total>0 грн</div>
+        </div>
+
+        <div class="cart-list" data-cart-list></div>
+
+        <article class="checkout card">
+          <h3 class="card-title">Оформлення замовлення</h3>
+
+          <form class="form" data-checkout-form>
+            <label>
+              <span>Ім’я *</span>
+              <input type="text" name="name" required value="XXXXXX">
+            </label>
+
+            <label>
+              <span>Телефон *</span>
+              <input type="tel" name="phone" required placeholder="+380...">
+            </label>
+
+            <label>
+              <span>Місто</span>
+              <input type="text" name="city" value="Львів">
+            </label>
+
+            <label>
+              <span>Коментар</span>
+              <textarea name="comment" rows="3" placeholder="Наприклад: зателефонувати після 18:00"></textarea>
+            </label>
+
+            <button class="btn primary" type="submit">Підтвердити замовлення ✅</button>
+
+            <p class="muted small">
+              Це демонстрація: дані ніде не відправляються.
+            </p>
+          </form>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
